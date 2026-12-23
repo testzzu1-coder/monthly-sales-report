@@ -1,0 +1,423 @@
+Bestellnummer;Bestelldatum;Artikel;Menge;Betrag
+EU-501;04.02.2026;Digital Scale;3;70,95 €
+EU-502;05.02.2026;Wasserkessel;1;60,80 €
+EU-503;09.02.2026;House Blend 1 kg;1;20,90 €
+EU-504;10.02.2026;Wasserkessel;1;60,80 €
+EU-505;10.02.2026;Digital Scale;1;23,65 €
+EU-506;12.02.2026;Digital Scale;1;23,65 €
+EU-507;13.02.2026;Filter Papers, 100 pack;1;8,07 €
+EU-508;14.02.2026;French Press;29;991,80 €
+EU-509;16.02.2026;Espresso Cups, set of 4;2;54,14 €
+EU-510;16.02.2026;Milk Frother;1;39,90 €
+EU-511;17.02.2026;House Blend 1 kg;2;41,80 €
+EU-512;17.02.2026;House Blend 1 kg;2;41,80 €
+EU-513;17.02.2026;Milk Frother;3;119,70 €
+EU-514;19.02.2026;House Blend 1 kg;1;20,90 €
+EU-515;19.02.2026;Filter Papers, 100 pack;2;16,14 €
+EU-516;19.02.2026;Filter Papers, 100 pack;1;8,07 €
+EU-517;20.02.2026;House Blend 1 kg;1;20,90 €
+EU-518;20.02.2026;Wasserkessel;1;60,80 €
+EU-519;21.02.2026;Wasserkessel;2;121,60 €
+EU-520;21.02.2026;Filter Papers, 100 pack;1;8,07 €
+EU-521;22.02.2026;French Press;1;34,20 €
+EU-522;23.02.2026;House Blend 1 kg;1;20,90 €
+EU-523;24.02.2026;House Blend 1 kg;2;41,80 €
+EU-524;25.02.2026;House Blend 1 kg;1;20,90 €
+EU-525;26.02.2026;Digital Scale;1;23,65 €
+EU-526;27.02.2026;House Blend 1 kg;1;20,90 €
+EU-527;28.02.2026;Burr Grinder;1;122,55 €
+EU-528;01.03.2026;Filter Papers, 100 pack;2;16,14 €
+EU-529;02.03.2026;Filter Papers, 100 pack;1;8,07 €
+EU-530;02.03.2026;Espresso Cups, set of 4;1;27,07 €
+EU-531;03.03.2026;Wasserkessel;2;121,60 €
+EU-532;03.03.2026;House Blend 1 kg;3;62,70 €
+EU-533;03.03.2026;Filter Papers, 100 pack;1;8,07 €
+EU-534;05.03.2026;French Press;2;68,40 €
+EU-535;05.03.2026;Burr Grinder;1;122,55 €
+EU-536;06.03.2026;Digital Scale;1;23,65 €
+EU-537;06.03.2026;House Blend 1 kg;2;41,80 €
+EU-538;08.03.2026;Digital Scale;3;70,95 €
+EU-539;08.03.2026;French Press;2;68,40 €
+EU-540;09.03.2026;Filter Papers, 100 pack;1;8,07 €
+EU-541;09.03.2026;Digital Scale;1;23,65 €
+EU-542;09.03.2026;House Blend 1 kg;1;20,90 €
+EU-543;10.03.2026;Espresso Cups, set of 4;1;27,07 €
+EU-544;11.03.2026;Filter Papers, 100 pack;2;16,14 €
+EU-545;12.03.2026;Espresso Cups, set of 4;2;54,14 €
+EU-546;12.03.2026;Digital Scale;1;23,65 €
+EU-547;13.03.2026;Espresso Cups, set of 4;1;27,07 €
+EU-548;13.03.2026;Milk Frother;4;159,60 €
+EU-549;13.03.2026;French Press;4;136,80 €
+EU-550;14.03.2026;Filter Papers, 100 pack;2;16,14 €
+EU-551;15.03.2026;Espresso Cups, set of 4;1;27,07 €
+EU-552;17.03.2026;Wasserkessel;2;121,60 €
+EU-553;18.03.2026;House Blend 1 kg;1;20,90 €
+EU-554;19.03.2026;Milk Frother;2;79,80 €
+EU-555;20.03.2026;Filter Papers, 100 pack;1;8,07 €
+EU-556;20.03.2026;Burr Grinder;1;122,55 €
+EU-557;21.03.2026;French Press;2;68,40 €
+EU-558;21.03.2026;House Blend 1 kg;1;20,90 €
+EU-559;22.03.2026;Digital Scale;1;23,65 €
+EU-560;22.03.2026;French Press;1;34,20 €
+EU-561;22.03.2026;Wasserkessel;1;60,80 €
+EU-562;23.03.2026;Filter Papers, 100 pack;2;16,14 €
+EU-563;23.03.2026;Filter Papers, 100 pack;1;8,07 €
+EU-564;23.03.2026;House Blend 1 kg;3;62,70 €
+EU-565;24.03.2026;House Blend 1 kg;1;20,90 €
+EU-566;25.03.2026;Burr Grinder;1;122,55 €
+EU-567;26.03.2026;Wasserkessel;1;60,80 €
+EU-543;26.03.2026;Espresso Cups, set of 4;-1;-27,07 €
+EU-569;26.03.2026;Burr Grinder;1;122,55 €
+EU-570;26.03.2026;Wasserkessel;1;60,80 €
+EU-531;27.03.2026;Wasserkessel;-2;-121,60 €
+EU-572;27.03.2026;Filter Papers, 100 pack;1;8,07 €
+EU-573;28.03.2026;House Blend 1 kg;1;20,90 €
+EU-574;28.03.2026;House Blend 1 kg;2;41,80 €
+EU-575;29.03.2026;Wasserkessel;4;243,20 €
+EU-576;29.03.2026;House Blend 1 kg;1;20,90 €
+EU-577;29.03.2026;Wasserkessel;1;60,80 €
+EU-578;30.03.2026;Milk Frother;1;39,90 €
+EU-579;31.03.2026;Milk Frother;2;79,80 €
+EU-580;01.04.2026;Digital Scale;1;23,65 €
+EU-581;01.04.2026;Milk Frother;2;79,80 €
+EU-555;04.04.2026;Filter Papers, 100 pack;-1;-8,07 €
+EU-583;04.04.2026;House Blend 1 kg;1;20,90 €
+EU-584;04.04.2026;Burr Grinder;1;122,55 €
+EU-585;05.04.2026;House Blend 1 kg;1;20,90 €
+EU-586;05.04.2026;Wasserkessel;1;60,80 €
+EU-587;06.04.2026;House Blend 1 kg;2;41,80 €
+EU-588;06.04.2026;Filter Papers, 100 pack;1;8,07 €
+EU-589;07.04.2026;French Press;1;34,20 €
+EU-576;08.04.2026;House Blend 1 kg;-1;-20,90 €
+EU-591;09.04.2026;Milk Frother;1;39,90 €
+EU-592;09.04.2026;House Blend 1 kg;1;20,90 €
+EU-593;09.04.2026;Milk Frother;1;39,90 €
+EU-594;10.04.2026;Filter Papers, 100 pack;29;234,03 €
+EU-595;10.04.2026;House Blend 1 kg;3;62,70 €
+EU-596;11.04.2026;House Blend 1 kg;1;20,90 €
+EU-597;11.04.2026;Digital Scale;2;47,30 €
+EU-598;11.04.2026;House Blend 1 kg;1;20,90 €
+EU-599;13.04.2026;Espresso Cups, set of 4;1;27,07 €
+EU-600;13.04.2026;Burr Grinder;4;490,20 €
+EU-601;13.04.2026;House Blend 1 kg;1;20,90 €
+EU-602;15.04.2026;Burr Grinder;1;122,55 €
+EU-603;17.04.2026;French Press;1;34,20 €
+EU-604;17.04.2026;Wasserkessel;1;60,80 €
+EU-605;17.04.2026;House Blend 1 kg;1;20,90 €
+EU-606;17.04.2026;Digital Scale;1;23,65 €
+EU-607;19.04.2026;Wasserkessel;4;243,20 €
+EU-608;19.04.2026;French Press;1;34,20 €
+EU-609;19.04.2026;House Blend 1 kg;3;62,70 €
+EU-610;19.04.2026;Wasserkessel;1;60,80 €
+EU-611;19.04.2026;Espresso Cups, set of 4;2;54,14 €
+EU-612;20.04.2026;Digital Scale;3;70,95 €
+EU-613;20.04.2026;French Press;1;34,20 €
+EU-614;21.04.2026;House Blend 1 kg;2;41,80 €
+EU-615;22.04.2026;Espresso Cups, set of 4;1;27,07 €
+EU-616;22.04.2026;Digital Scale;1;23,65 €
+EU-617;22.04.2026;Digital Scale;1;23,65 €
+EU-618;22.04.2026;House Blend 1 kg;1;20,90 €
+EU-619;23.04.2026;Milk Frother;2;79,80 €
+EU-620;23.04.2026;Filter Papers, 100 pack;2;16,14 €
+EU-621;24.04.2026;Digital Scale;1;23,65 €
+EU-622;25.04.2026;Milk Frother;1;39,90 €
+EU-623;25.04.2026;Wasserkessel;1;60,80 €
+EU-624;26.04.2026;Digital Scale;2;47,30 €
+EU-625;27.04.2026;Digital Scale;1;23,65 €
+EU-626;27.04.2026;Burr Grinder;2;245,10 €
+EU-627;27.04.2026;French Press;1;34,20 €
+EU-628;28.04.2026;Burr Grinder;4;490,20 €
+EU-629;28.04.2026;Filter Papers, 100 pack;2;16,14 €
+EU-630;29.04.2026;Milk Frother;1;39,90 €
+EU-631;30.04.2026;Milk Frother;1;39,90 €
+EU-632;30.04.2026;House Blend 1 kg;1;20,90 €
+EU-633;30.04.2026;Digital Scale;1;23,65 €
+EU-634;02.05.2026;Espresso Cups, set of 4;1;27,07 €
+EU-635;02.05.2026;Espresso Cups, set of 4;2;54,14 €
+EU-636;03.05.2026;Wasserkessel;2;121,60 €
+EU-637;03.05.2026;Milk Frother;2;79,80 €
+EU-638;03.05.2026;Filter Papers, 100 pack;1;8,07 €
+EU-639;04.05.2026;Filter Papers, 100 pack;2;16,14 €
+EU-640;05.05.2026;Digital Scale;3;70,95 €
+EU-641;05.05.2026;Milk Frother;1;39,90 €
+EU-642;06.05.2026;House Blend 1 kg;1;20,90 €
+EU-643;07.05.2026;House Blend 1 kg;1;20,90 €
+EU-644;07.05.2026;Espresso Cups, set of 4;2;54,14 €
+EU-645;07.05.2026;House Blend 1 kg;1;20,90 €
+EU-646;07.05.2026;House Blend 1 kg;3;62,70 €
+EU-647;08.05.2026;Burr Grinder;1;122,55 €
+EU-648;09.05.2026;Wasserkessel;2;121,60 €
+EU-649;09.05.2026;House Blend 1 kg;4;83,60 €
+EU-650;10.05.2026;Filter Papers, 100 pack;2;16,14 €
+EU-651;11.05.2026;Burr Grinder;1;122,55 €
+EU-652;12.05.2026;House Blend 1 kg;1;20,90 €
+EU-653;12.05.2026;House Blend 1 kg;1;20,90 €
+EU-654;13.05.2026;Filter Papers, 100 pack;3;24,21 €
+EU-655;13.05.2026;House Blend 1 kg;1;20,90 €
+EU-656;14.05.2026;Filter Papers, 100 pack;2;16,14 €
+EU-657;14.05.2026;Digital Scale;1;23,65 €
+EU-658;14.05.2026;Digital Scale;1;23,65 €
+EU-659;14.05.2026;House Blend 1 kg;2;41,80 €
+EU-660;15.05.2026;Milk Frother;1;39,90 €
+EU-661;15.05.2026;Wasserkessel;1;60,80 €
+EU-662;16.05.2026;House Blend 1 kg;1;20,90 €
+EU-647;16.05.2026;Burr Grinder;-1;-122,55 €
+EU-651;17.05.2026;Burr Grinder;-1;-122,55 €
+EU-665;18.05.2026;Wasserkessel;1;60,80 €
+EU-666;18.05.2026;French Press;1;34,20 €
+EU-667;19.05.2026;House Blend 1 kg;1;20,90 €
+EU-668;19.05.2026;Burr Grinder;1;122,55 €
+EU-669;20.05.2026;Filter Papers, 100 pack;2;16,14 €
+EU-670;20.05.2026;Filter Papers, 100 pack;1;8,07 €
+EU-671;20.05.2026;Milk Frother;1;39,90 €
+EU-672;20.05.2026;House Blend 1 kg;2;41,80 €
+EU-673;20.05.2026;French Press;1;34,20 €
+EU-674;21.05.2026;Filter Papers, 100 pack;1;8,07 €
+EU-675;21.05.2026;Wasserkessel;2;121,60 €
+EU-676;22.05.2026;Filter Papers, 100 pack;4;32,28 €
+EU-677;24.05.2026;House Blend 1 kg;2;41,80 €
+EU-678;24.05.2026;Burr Grinder;4;490,20 €
+EU-679;24.05.2026;House Blend 1 kg;1;20,90 €
+EU-680;25.05.2026;Espresso Cups, set of 4;1;27,07 €
+EU-681;25.05.2026;House Blend 1 kg;1;20,90 €
+EU-682;25.05.2026;Burr Grinder;1;122,55 €
+EU-683;26.05.2026;House Blend 1 kg;1;20,90 €
+EU-684;27.05.2026;House Blend 1 kg;1;20,90 €
+EU-685;28.05.2026;Espresso Cups, set of 4;1;27,07 €
+EU-686;28.05.2026;Espresso Cups, set of 4;2;54,14 €
+EU-687;29.05.2026;French Press;1;34,20 €
+EU-688;29.05.2026;French Press;1;34,20 €
+EU-689;30.05.2026;Wasserkessel;1;60,80 €
+EU-690;30.05.2026;Espresso Cups, set of 4;2;54,14 €
+EU-691;31.05.2026;Digital Scale;1;23,65 €
+EU-692;31.05.2026;Wasserkessel;1;60,80 €
+EU-693;31.05.2026;Wasserkessel;1;60,80 €
+EU-694;31.05.2026;House Blend 1 kg;1;20,90 €
+EU-695;02.06.2026;Filter Papers, 100 pack;1;8,07 €
+EU-696;03.06.2026;Burr Grinder;1;122,55 €
+EU-697;04.06.2026;Digital Scale;1;23,65 €
+EU-698;04.06.2026;House Blend 1 kg;3;62,70 €
+EU-699;05.06.2026;Filter Papers, 100 pack;2;16,14 €
+EU-700;05.06.2026;House Blend 1 kg;1;20,90 €
+EU-701;05.06.2026;Digital Scale;1;23,65 €
+EU-702;05.06.2026;Milk Frother;2;79,80 €
+EU-703;06.06.2026;Milk Frother;1;39,90 €
+EU-704;06.06.2026;Milk Frother;2;79,80 €
+EU-705;08.06.2026;French Press;21;718,20 €
+EU-706;11.06.2026;House Blend 1 kg;1;20,90 €
+EU-707;11.06.2026;French Press;3;102,60 €
+EU-708;11.06.2026;House Blend 1 kg;1;20,90 €
+EU-709;12.06.2026;Wasserkessel;1;60,80 €
+EU-710;13.06.2026;Digital Scale;1;23,65 €
+EU-711;13.06.2026;Espresso Cups, set of 4;1;27,07 €
+EU-712;13.06.2026;Filter Papers, 100 pack;1;8,07 €
+EU-713;14.06.2026;Espresso Cups, set of 4;1;27,07 €
+EU-714;14.06.2026;Digital Scale;1;23,65 €
+EU-715;14.06.2026;French Press;1;34,20 €
+EU-716;14.06.2026;Filter Papers, 100 pack;1;8,07 €
+EU-717;14.06.2026;Espresso Cups, set of 4;1;27,07 €
+EU-718;15.06.2026;Burr Grinder;1;122,55 €
+EU-719;15.06.2026;Wasserkessel;1;60,80 €
+EU-720;15.06.2026;Burr Grinder;2;245,10 €
+EU-721;15.06.2026;Wasserkessel;1;60,80 €
+EU-722;16.06.2026;Wasserkessel;1;60,80 €
+EU-723;17.06.2026;Filter Papers, 100 pack;1;8,07 €
+EU-724;17.06.2026;French Press;1;34,20 €
+EU-725;18.06.2026;House Blend 1 kg;2;41,80 €
+EU-726;18.06.2026;House Blend 1 kg;1;20,90 €
+EU-727;18.06.2026;Burr Grinder;1;122,55 €
+EU-728;19.06.2026;Wasserkessel;2;121,60 €
+EU-704;20.06.2026;Milk Frother;-2;-79,80 €
+EU-730;23.06.2026;Filter Papers, 100 pack;1;8,07 €
+EU-731;25.06.2026;House Blend 1 kg;1;20,90 €
+EU-732;26.06.2026;House Blend 1 kg;2;41,80 €
+EU-733;27.06.2026;Filter Papers, 100 pack;1;8,07 €
+EU-734;27.06.2026;French Press;1;34,20 €
+EU-735;28.06.2026;French Press;2;68,40 €
+EU-736;29.06.2026;Wasserkessel;2;121,60 €
+EU-737;29.06.2026;Filter Papers, 100 pack;3;24,21 €
+EU-738;29.06.2026;Wasserkessel;2;121,60 €
+EU-739;29.06.2026;House Blend 1 kg;1;20,90 €
+EU-740;30.06.2026;Burr Grinder;1;122,55 €
+EU-741;30.06.2026;House Blend 1 kg;1;20,90 €
+EU-742;30.06.2026;Milk Frother;1;39,90 €
+EU-743;01.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-744;01.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-745;01.07.2026;Burr Grinder;1;122,55 €
+EU-746;02.07.2026;French Press;1;34,20 €
+EU-747;02.07.2026;Burr Grinder;1;122,55 €
+EU-748;03.07.2026;Burr Grinder;2;245,10 €
+EU-749;03.07.2026;Filter Papers, 100 pack;3;24,21 €
+EU-750;03.07.2026;Espresso Cups, set of 4;1;27,07 €
+EU-751;03.07.2026;French Press;1;34,20 €
+EU-752;03.07.2026;House Blend 1 kg;1;20,90 €
+EU-753;04.07.2026;French Press;2;68,40 €
+EU-754;04.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-755;04.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-756;05.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-757;05.07.2026;Burr Grinder;13;1.593,15 €
+EU-758;05.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-759;05.07.2026;House Blend 1 kg;1;20,90 €
+EU-760;06.07.2026;French Press;2;68,40 €
+EU-761;06.07.2026;French Press;1;34,20 €
+EU-762;07.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-763;07.07.2026;Milk Frother;1;39,90 €
+EU-764;08.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-765;08.07.2026;Espresso Cups, set of 4;3;81,21 €
+EU-766;08.07.2026;French Press;2;68,40 €
+EU-767;08.07.2026;Filter Papers, 100 pack;3;24,21 €
+EU-768;09.07.2026;French Press;2;68,40 €
+EU-769;10.07.2026;Burr Grinder;1;122,55 €
+EU-770;11.07.2026;Wasserkessel;2;121,60 €
+EU-771;11.07.2026;Burr Grinder;1;122,55 €
+EU-772;11.07.2026;Wasserkessel;1;60,80 €
+EU-773;12.07.2026;Burr Grinder;1;122,55 €
+EU-774;12.07.2026;Burr Grinder;1;122,55 €
+EU-775;13.07.2026;Milk Frother;1;39,90 €
+EU-776;14.07.2026;House Blend 1 kg;1;20,90 €
+EU-777;14.07.2026;Milk Frother;1;39,90 €
+EU-778;15.07.2026;Wasserkessel;2;121,60 €
+EU-779;15.07.2026;Digital Scale;1;23,65 €
+EU-780;16.07.2026;House Blend 1 kg;1;20,90 €
+EU-781;16.07.2026;House Blend 1 kg;1;20,90 €
+EU-782;16.07.2026;Espresso Cups, set of 4;2;54,14 €
+EU-783;16.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-784;17.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-785;17.07.2026;Wasserkessel;1;60,80 €
+EU-772;18.07.2026;Wasserkessel;-1;-60,80 €
+EU-787;18.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-788;19.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-789;20.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-790;20.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-791;20.07.2026;House Blend 1 kg;16;334,40 €
+EU-792;20.07.2026;Espresso Cups, set of 4;2;54,14 €
+EU-793;20.07.2026;Espresso Cups, set of 4;1;27,07 €
+EU-794;20.07.2026;French Press;3;102,60 €
+EU-795;21.07.2026;House Blend 1 kg;1;20,90 €
+EU-796;21.07.2026;Burr Grinder;3;367,65 €
+EU-797;22.07.2026;Wasserkessel;1;60,80 €
+EU-798;22.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-799;23.07.2026;Digital Scale;2;47,30 €
+EU-800;24.07.2026;House Blend 1 kg;4;83,60 €
+EU-801;24.07.2026;French Press;2;68,40 €
+EU-802;26.07.2026;House Blend 1 kg;3;62,70 €
+EU-803;27.07.2026;Digital Scale;1;23,65 €
+EU-804;28.07.2026;House Blend 1 kg;2;41,80 €
+EU-805;28.07.2026;French Press;1;34,20 €
+EU-806;29.07.2026;Filter Papers, 100 pack;2;16,14 €
+EU-807;30.07.2026;Milk Frother;1;39,90 €
+EU-9001;31.06.2026;French Press;1;34,20 €
+EU-808;30.07.2026;Filter Papers, 100 pack;1;8,07 €
+EU-809;30.07.2026;Digital Scale;1;23,65 €
+EU-810;31.07.2026;Burr Grinder;1;122,55 €
+EU-811;31.07.2026;Espresso Cups, set of 4;3;81,21 €
+EU-812;02.08.2026;Filter Papers, 100 pack;2;16,14 €
+EU-813;05.08.2026;Filter Papers, 100 pack;1;8,07 €
+EU-814;05.08.2026;Burr Grinder;2;245,10 €
+EU-815;06.08.2026;Milk Frother;3;119,70 €
+EU-816;06.08.2026;Digital Scale;1;23,65 €
+EU-817;06.08.2026;House Blend 1 kg;1;20,90 €
+EU-818;06.08.2026;Wasserkessel;2;121,60 €
+EU-819;06.08.2026;Digital Scale;1;23,65 €
+EU-820;08.08.2026;House Blend 1 kg;1;20,90 €
+EU-821;10.08.2026;Filter Papers, 100 pack;1;8,07 €
+EU-822;10.08.2026;Espresso Cups, set of 4;1;27,07 €
+EU-9002;15.07.2026;Milk Frother;1;
+EU-823;11.08.2026;House Blend 1 kg;1;20,90 €
+EU-824;11.08.2026;French Press;1;34,20 €
+EU-825;12.08.2026;Wasserkessel;3;182,40 €
+EU-826;14.08.2026;Digital Scale;1;23,65 €
+EU-827;14.08.2026;Digital Scale;2;47,30 €
+EU-825;14.08.2026;Wasserkessel;-3;-182,40 €
+EU-829;14.08.2026;Wasserkessel;3;182,40 €
+EU-830;15.08.2026;Burr Grinder;1;122,55 €
+EU-831;15.08.2026;House Blend 1 kg;2;41,80 €
+EU-832;15.08.2026;House Blend 1 kg;1;20,90 €
+EU-833;16.08.2026;Burr Grinder;1;122,55 €
+EU-834;17.08.2026;Espresso Cups, set of 4;2;54,14 €
+EU-835;18.08.2026;Filter Papers, 100 pack;1;8,07 €
+EU-836;18.08.2026;Filter Papers, 100 pack;1;8,07 €
+EU-837;18.08.2026;Burr Grinder;4;490,20 €
+EU-838;18.08.2026;Filter Papers, 100 pack;1;8,07 €
+EU-839;20.08.2026;Filter Papers, 100 pack;1;8,07 €
+EU-840;21.08.2026;House Blend 1 kg;1;20,90 €
+EU-841;21.08.2026;House Blend 1 kg;1;20,90 €
+EU-842;21.08.2026;Espresso Cups, set of 4;2;54,14 €
+EU-843;23.08.2026;Milk Frother;1;39,90 €
+EU-844;23.08.2026;Burr Grinder;1;122,55 €
+EU-845;23.08.2026;House Blend 1 kg;2;41,80 €
+EU-846;24.08.2026;Digital Scale;1;23,65 €
+EU-847;25.08.2026;Filter Papers, 100 pack;1;8,07 €
+EU-848;26.08.2026;Espresso Cups, set of 4;1;27,07 €
+EU-849;27.08.2026;Espresso Cups, set of 4;1;27,07 €
+EU-850;27.08.2026;Filter Papers, 100 pack;1;8,07 €
+EU-851;27.08.2026;House Blend 1 kg;2;41,80 €
+EU-852;28.08.2026;Filter Papers, 100 pack;3;24,21 €
+EU-853;28.08.2026;French Press;3;102,60 €
+EU-854;29.08.2026;House Blend 1 kg;1;20,90 €
+EU-855;29.08.2026;Filter Papers, 100 pack;2;16,14 €
+EU-856;30.08.2026;House Blend 1 kg;2;41,80 €
+EU-857;31.08.2026;French Press;1;34,20 €
+EU-858;31.08.2026;French Press;2;68,40 €
+EU-859;31.08.2026;House Blend 1 kg;2;41,80 €
+EU-860;01.09.2026;House Blend 1 kg;1;20,90 €
+EU-861;01.09.2026;House Blend 1 kg;4;83,60 €
+EU-862;01.09.2026;French Press;1;34,20 €
+EU-863;01.09.2026;Burr Grinder;2;245,10 €
+EU-864;02.09.2026;Wasserkessel;2;121,60 €
+EU-865;02.09.2026;Espresso Cups, set of 4;1;27,07 €
+EU-866;04.09.2026;Burr Grinder;2;245,10 €
+EU-867;04.09.2026;Milk Frother;1;39,90 €
+EU-868;04.09.2026;Espresso Cups, set of 4;1;27,07 €
+EU-869;04.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-854;05.09.2026;House Blend 1 kg;-1;-20,90 €
+EU-871;05.09.2026;Digital Scale;4;94,60 €
+EU-872;06.09.2026;Filter Papers, 100 pack;23;185,61 €
+EU-873;06.09.2026;Wasserkessel;1;60,80 €
+EU-874;06.09.2026;House Blend 1 kg;1;20,90 €
+EU-875;06.09.2026;French Press;1;34,20 €
+EU-876;06.09.2026;Milk Frother;2;79,80 €
+EU-877;06.09.2026;Espresso Cups, set of 4;1;27,07 €
+EU-878;06.09.2026;House Blend 1 kg;15;313,50 €
+EU-879;07.09.2026;Wasserkessel;2;121,60 €
+EU-880;07.09.2026;House Blend 1 kg;1;20,90 €
+EU-881;09.09.2026;Milk Frother;1;39,90 €
+EU-882;10.09.2026;Wasserkessel;1;60,80 €
+EU-883;11.09.2026;House Blend 1 kg;1;20,90 €
+EU-884;12.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-885;13.09.2026;Burr Grinder;1;122,55 €
+EU-886;13.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-887;14.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-888;15.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-889;16.09.2026;French Press;2;68,40 €
+EU-890;17.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-891;17.09.2026;Wasserkessel;2;121,60 €
+EU-892;17.09.2026;Filter Papers, 100 pack;2;16,14 €
+EU-893;18.09.2026;Milk Frother;1;39,90 €
+EU-894;18.09.2026;Filter Papers, 100 pack;3;24,21 €
+EU-895;19.09.2026;House Blend 1 kg;1;20,90 €
+EU-896;20.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-897;20.09.2026;Milk Frother;1;39,90 €
+EU-898;20.09.2026;Digital Scale;2;47,30 €
+EU-899;21.09.2026;Wasserkessel;2;121,60 €
+EU-860;21.09.2026;House Blend 1 kg;-1;-20,90 €
+EU-901;21.09.2026;French Press;1;34,20 €
+EU-902;21.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-903;22.09.2026;Milk Frother;1;39,90 €
+EU-904;23.09.2026;Filter Papers, 100 pack;3;24,21 €
+EU-905;23.09.2026;House Blend 1 kg;1;20,90 €
+EU-906;23.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-907;24.09.2026;French Press;1;34,20 €
+EU-908;24.09.2026;Wasserkessel;1;60,80 €
+EU-909;25.09.2026;House Blend 1 kg;1;20,90 €
+EU-910;26.09.2026;Burr Grinder;2;245,10 €
+EU-911;26.09.2026;House Blend 1 kg;1;20,90 €
+EU-912;26.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-913;28.09.2026;Espresso Cups, set of 4;1;27,07 €
+EU-914;29.09.2026;Wasserkessel;2;121,60 €
+EU-915;29.09.2026;Filter Papers, 100 pack;1;8,07 €
+EU-916;29.09.2026;Filter Papers, 100 pack;2;16,14 €
+EU-917;30.09.2026;Digital Scale;3;70,95 €
+EU-918;30.09.2026;French Press;1;34,20 €
+EU-919;30.09.2026;House Blend 1 kg;3;62,70 €
+EU-920;30.09.2026;Filter Papers, 100 pack;4;32,28 €

@@ -1,0 +1,785 @@
+Order ID,Order Date,Product Name,Qty,Unit Price,Line Total,Status
+W10001,01/02/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10002,01/02/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10003,01/02/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10004,01/02/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10005,01/03/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10006,01/03/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10007,01/04/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10008,01/04/2026,French Press,3,$36.00,$108.00,Paid
+W10009,01/05/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10010,01/05/2026,"Filter Papers, 100 pack",4,$8.50,$34.00,Paid
+W10011,01/05/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10012,01/05/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10013,01/05/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10014,01/06/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10015,01/06/2026,French Press,2,$36.00,$72.00,Paid
+W10016,01/07/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10017,01/07/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10018,01/07/2026,French Press,1,$36.00,$36.00,Paid
+W10019,01/07/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10020,01/08/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10021,01/09/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10022,01/09/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10023,01/09/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10024,01/09/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10025,01/09/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10026,01/09/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10027,01/09/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10028,01/10/2026,French Press,1,$36.00,$36.00,Paid
+W10029,01/10/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10030,01/10/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10031,01/10/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10032,01/11/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10033,01/11/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10034,01/11/2026,French Press,1,$36.00,$36.00,Paid
+W10035,01/12/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10036,01/12/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10037,01/12/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10038,01/13/2026,French Press,1,$36.00,$36.00,Paid
+W10039,01/13/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10040,01/13/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10041,01/13/2026,Burr Grinder,2,$129.00,$258.00,Paid
+W10042,01/13/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10043,01/14/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10044,01/14/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10045,01/14/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10046,01/14/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10047,01/14/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10048,01/15/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10049,01/15/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10050,01/16/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10051,01/17/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10052,01/17/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10053,01/18/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10054,01/18/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10055,01/19/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10056,01/19/2026,French Press,4,$36.00,$144.00,Paid
+W10057,01/19/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10058,01/20/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10059,01/21/2026,French Press,1,$36.00,$36.00,Paid
+W10052,01/22/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Refund
+W10061,01/22/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10062,01/22/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10063,01/23/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10064,01/23/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10065,01/24/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10066,01/24/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10067,01/24/2026,Milk Frother,2,$42.00,$84.00,Paid
+W19002,02/30/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10068,01/25/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10069,01/25/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10070,01/25/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10071,01/25/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10072,01/25/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10073,01/27/2026,French Press,1,$36.00,$36.00,Paid
+W10074,01/27/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10075,01/27/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10076,01/28/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10077,01/28/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10078,01/28/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10079,01/29/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10080,01/29/2026,French Press,4,$36.00,$144.00,Paid
+W10081,01/30/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10082,01/30/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10083,01/30/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10084,01/30/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10085,01/30/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10084,01/31/2026,House Blend 1 kg,1,$22.00,$22.00,Refund
+W10087,01/31/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10088,02/01/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10089,02/01/2026,French Press,1,$36.00,$36.00,Paid
+W10090,02/01/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10091,02/01/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10092,02/01/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10093,02/01/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10094,02/02/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10095,02/02/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10096,02/03/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10097,02/03/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10098,02/03/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10099,02/03/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10100,02/03/2026,French Press,1,$36.00,$36.00,Paid
+W10101,02/03/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10102,02/04/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W19005,05/21/2026,Burr Grinder,1,$129.00,$129.00,Cancelled
+W10103,02/04/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10104,02/05/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10105,02/05/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10106,02/05/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10107,02/05/2026,French Press,1,$36.00,$36.00,Paid
+W10108,02/05/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10075,02/05/2026,Milk Frother,1,$42.00,$42.00,Refund
+W10110,02/06/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10111,02/06/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10112,02/06/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10113,02/06/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10114,02/06/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10115,02/06/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10116,02/07/2026,French Press,1,$36.00,$36.00,Paid
+W10117,02/07/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10118,02/07/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10098,02/08/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Refund
+W10120,02/08/2026,French Press,1,$36.00,$36.00,Paid
+W10121,02/08/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10122,02/09/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10123,02/09/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10124,02/10/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10125,02/10/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10126,02/10/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10127,02/10/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10128,02/11/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10129,02/11/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10130,02/11/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10131,02/11/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10132,02/11/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10133,02/11/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10134,02/12/2026,Pour-over Kettle,4,$64.00,$256.00,Paid
+W10135,02/12/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10136,02/12/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10137,02/12/2026,Digital Scale,3,$24.90,$74.70,Paid
+W10138,02/12/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10139,02/12/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10140,02/13/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10137,02/13/2026,Digital Scale,3,$24.90,$74.70,Refund
+W10142,02/13/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10143,02/13/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10144,02/14/2026,Burr Grinder,3,$129.00,$387.00,Paid
+W10145,02/14/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10146,02/14/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10147,02/14/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10148,02/15/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10149,02/15/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10150,02/16/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10151,02/16/2026,French Press,2,$36.00,$72.00,Paid
+W10152,02/17/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10153,02/17/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10154,02/17/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10155,02/18/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10156,02/20/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10157,02/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10158,02/22/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10159,02/22/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10160,02/22/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10161,02/22/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10162,02/22/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10163,02/22/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10164,02/23/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10165,02/23/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10166,02/23/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10167,02/23/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10168,02/23/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10169,02/23/2026,French Press,1,$36.00,$36.00,Paid
+W10170,02/24/2026,Pour-over Kettle,16,$64.00,"$1,024.00",Paid
+W10171,02/24/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10172,02/25/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10173,02/25/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10174,02/25/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10175,02/25/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10176,02/26/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10177,02/27/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10178,02/27/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10179,02/27/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10180,02/27/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10181,02/28/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10182,02/28/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10183,02/28/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10184,02/28/2026,French Press,1,$36.00,$36.00,Paid
+W10185,03/01/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10186,03/01/2026,Milk Frother,3,$42.00,$126.00,Paid
+W10187,03/01/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10185,03/01/2026,Digital Scale,1,$24.90,$24.90,Refund
+W10189,03/01/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10190,03/01/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10191,03/01/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10192,03/02/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10193,03/02/2026,French Press,1,$36.00,$36.00,Paid
+W10194,03/03/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10195,03/03/2026,French Press,1,$36.00,$36.00,Paid
+W10196,03/03/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10197,03/03/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10198,03/03/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10199,03/04/2026,French Press,1,$36.00,$36.00,Paid
+W10200,03/04/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10201,03/05/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10202,03/05/2026,"Filter Papers, 100 pack",4,$8.50,$34.00,Paid
+W10203,03/05/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10204,03/05/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10205,03/06/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10206,03/06/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10207,03/06/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10208,03/06/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10209,03/06/2026,Pour-over Kettle,4,$64.00,$256.00,Paid
+W10210,03/07/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10211,03/08/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10212,03/08/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10213,03/08/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10214,03/08/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10215,03/09/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10216,03/09/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10217,03/11/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10218,03/12/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10219,03/12/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10220,03/12/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10221,03/12/2026,French Press,1,$36.00,$36.00,Paid
+W10222,03/13/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10223,03/13/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10224,03/13/2026,French Press,28,$36.00,"$1,008.00",Paid
+W10225,03/13/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10226,03/14/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10227,03/14/2026,Milk Frother,4,$42.00,$168.00,Paid
+W10228,03/14/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10229,03/14/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10230,03/14/2026,House Blend 1 kg,4,$22.00,$88.00,Paid
+W10231,03/14/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10232,03/14/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10233,03/14/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10234,03/15/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10235,03/15/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10236,03/15/2026,French Press,1,$36.00,$36.00,Paid
+W10237,03/15/2026,"Espresso Cups, set of 4",3,$28.50,$85.50,Paid
+W10238,03/15/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10239,03/15/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10214,03/16/2026,Digital Scale,1,$24.90,$24.90,Refund
+W10241,03/16/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10242,03/16/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10243,03/16/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10244,03/17/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10245,03/17/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10246,03/18/2026,French Press,1,$36.00,$36.00,Paid
+W10247,03/18/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10248,03/19/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10249,03/19/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10250,03/20/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10251,03/20/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10252,03/20/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10253,03/20/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10254,03/21/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10255,03/21/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10238,03/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Refund
+W10257,03/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10258,03/22/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10259,03/22/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10260,03/23/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10261,03/23/2026,French Press,1,$36.00,$36.00,Paid
+W10262,03/24/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10263,03/24/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10264,03/24/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10265,03/24/2026,Burr Grinder,3,$129.00,$387.00,Paid
+W10266,03/24/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10267,03/25/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10268,03/25/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10269,03/25/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10270,03/25/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10271,03/25/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10272,03/25/2026,French Press,1,$36.00,$36.00,Paid
+W19003,03/14/2026,Digital Scale,1,,n/a,Paid
+W10273,03/26/2026,Milk Frother,17,$42.00,$714.00,Paid
+W10274,03/26/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10275,03/26/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10276,03/26/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10277,03/26/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10278,03/26/2026,Digital Scale,3,$24.90,$74.70,Paid
+W10279,03/27/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10280,03/27/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10281,03/27/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10282,03/27/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10283,03/27/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10257,03/28/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Refund
+W10285,03/28/2026,French Press,1,$36.00,$36.00,Paid
+W10286,03/28/2026,French Press,1,$36.00,$36.00,Paid
+W10287,03/28/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10288,03/28/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10289,03/28/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10285,03/29/2026,French Press,1,$36.00,$36.00,Refund
+W10291,03/29/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10292,03/29/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10293,03/29/2026,House Blend 1 kg,4,$22.00,$88.00,Paid
+W10294,03/30/2026,Burr Grinder,3,$129.00,$387.00,Paid
+W10295,03/30/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10296,03/31/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10297,03/31/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10298,03/31/2026,French Press,1,$36.00,$36.00,Paid
+W10299,03/31/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10300,03/31/2026,French Press,1,$36.00,$36.00,Paid
+W10301,03/31/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10302,04/02/2026,French Press,1,$36.00,$36.00,Paid
+W10303,04/03/2026,French Press,1,$36.00,$36.00,Paid
+W10304,04/03/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10305,04/03/2026,French Press,1,$36.00,$36.00,Paid
+W10306,04/03/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10307,04/03/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10308,04/03/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10309,04/04/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10289,04/04/2026,House Blend 1 kg,3,$22.00,$66.00,Refund
+W10311,04/04/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10312,04/04/2026,Burr Grinder,2,$129.00,$258.00,Paid
+W10313,04/04/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10314,04/04/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10315,04/05/2026,French Press,1,$36.00,$36.00,Paid
+W10316,04/05/2026,"Espresso Cups, set of 4",4,$28.50,$114.00,Paid
+W10317,04/05/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10318,04/05/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10319,04/06/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10320,04/06/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10321,04/07/2026,Milk Frother,3,$42.00,$126.00,Paid
+W10322,04/07/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10323,04/07/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10324,04/07/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10325,04/08/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10326,04/08/2026,French Press,1,$36.00,$36.00,Paid
+W10327,04/08/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10328,04/08/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10329,04/08/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10330,04/08/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10331,04/09/2026,French Press,1,$36.00,$36.00,Paid
+W10332,04/09/2026,French Press,14,$36.00,$504.00,Paid
+W10333,04/09/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10334,04/09/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10335,04/09/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10336,04/10/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10337,04/10/2026,Milk Frother,3,$42.00,$126.00,Paid
+W10338,04/10/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10339,04/10/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10340,04/10/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10341,04/11/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10342,04/11/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10343,04/11/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W19006,05/28/2026,Burr Grinder,2,$129.00,$258.00,Cancelled
+W10344,04/11/2026,"Espresso Cups, set of 4",4,$28.50,$114.00,Paid
+W10345,04/11/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10346,04/11/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10347,04/12/2026,French Press,1,$36.00,$36.00,Paid
+W10348,04/12/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10349,04/12/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10350,04/12/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10351,04/12/2026,French Press,1,$36.00,$36.00,Paid
+W10352,04/13/2026,French Press,1,$36.00,$36.00,Paid
+W10353,04/13/2026,Burr Grinder,2,$129.00,$258.00,Paid
+W10354,04/13/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10355,04/13/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10356,04/13/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10357,04/13/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10358,04/13/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10359,04/14/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10360,04/14/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10361,04/14/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10362,04/14/2026,French Press,1,$36.00,$36.00,Paid
+W10363,04/15/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10364,04/15/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10365,04/16/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10366,04/16/2026,French Press,1,$36.00,$36.00,Paid
+W10367,04/16/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10368,04/16/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10369,04/16/2026,Pour-over Kettle,4,$64.00,$256.00,Paid
+W10333,04/16/2026,Pour-over Kettle,1,$64.00,$64.00,Refund
+W10371,04/17/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10372,04/17/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10373,04/17/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10374,04/17/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10375,04/17/2026,French Press,1,$36.00,$36.00,Paid
+W10376,04/17/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10377,04/18/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10378,04/18/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10379,04/18/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10380,04/18/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10381,04/18/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10382,04/18/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10383,04/19/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10384,04/19/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10385,04/19/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10386,04/19/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10387,04/19/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10388,04/19/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10389,04/19/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10390,04/19/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10391,04/20/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10392,04/20/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10393,04/20/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10394,04/20/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10389,04/20/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Refund
+W10396,04/21/2026,"Filter Papers, 100 pack",4,$8.50,$34.00,Paid
+W10397,04/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10398,04/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10399,04/21/2026,French Press,1,$36.00,$36.00,Paid
+W10400,04/21/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10401,04/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10402,04/21/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10403,04/22/2026,Burr Grinder,2,$129.00,$258.00,Paid
+W10404,04/22/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10405,04/23/2026,Digital Scale,3,$24.90,$74.70,Paid
+W10406,04/23/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10407,04/23/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10408,04/23/2026,"Espresso Cups, set of 4",3,$28.50,$85.50,Paid
+W10409,04/24/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10410,04/24/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10411,04/25/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10412,04/25/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10413,04/26/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10414,04/26/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10415,04/26/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10416,04/27/2026,French Press,2,$36.00,$72.00,Paid
+W10417,04/27/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10418,04/27/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10419,04/27/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10420,04/28/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10421,04/28/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10422,04/28/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10423,04/28/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10424,04/29/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10425,04/29/2026,French Press,2,$36.00,$72.00,Paid
+W10426,04/29/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10427,04/29/2026,Milk Frother,4,$42.00,$168.00,Paid
+W10428,04/29/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10429,04/29/2026,French Press,1,$36.00,$36.00,Paid
+W10430,04/29/2026,House Blend 1 kg,4,$22.00,$88.00,Paid
+W10431,04/30/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10432,04/30/2026,Burr Grinder,2,$129.00,$258.00,Paid
+W10433,04/30/2026,"Espresso Cups, set of 4",3,$28.50,$85.50,Paid
+W10434,04/30/2026,Burr Grinder,4,$129.00,$516.00,Paid
+W10435,05/01/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10436,05/02/2026,Burr Grinder,3,$129.00,$387.00,Paid
+W10437,05/02/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10438,05/02/2026,French Press,1,$36.00,$36.00,Paid
+W10439,05/02/2026,House Blend 1 kg,4,$22.00,$88.00,Paid
+W10440,05/02/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10441,05/02/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10442,05/02/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10443,05/03/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10444,05/03/2026,French Press,1,$36.00,$36.00,Paid
+W10445,05/03/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10446,05/03/2026,French Press,1,$36.00,$36.00,Paid
+W10447,05/04/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10448,05/04/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10449,05/04/2026,French Press,1,$36.00,$36.00,Paid
+W10450,05/04/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10451,05/04/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10452,05/05/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10453,05/05/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10454,05/05/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10455,05/05/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10456,05/05/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10457,05/05/2026,"Espresso Cups, set of 4",4,$28.50,$114.00,Paid
+W10458,05/05/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10459,05/06/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10460,05/06/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10461,05/06/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10462,05/06/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10463,05/06/2026,Pour-over Kettle,3,$64.00,$192.00,Paid
+W10464,05/06/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10465,05/06/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10466,05/07/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10467,05/07/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10468,05/07/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10469,05/07/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10470,05/07/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10471,05/07/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10472,05/07/2026,Burr Grinder,3,$129.00,$387.00,Paid
+W10473,05/07/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10474,05/07/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10475,05/07/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10476,05/08/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10477,05/08/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10478,05/08/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10479,05/08/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10480,05/08/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10481,05/08/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10482,05/08/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10483,05/08/2026,French Press,1,$36.00,$36.00,Paid
+W10484,05/09/2026,Burr Grinder,11,$129.00,"$1,419.00",Paid
+W10485,05/09/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10486,05/09/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10487,05/09/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10488,05/09/2026,French Press,1,$36.00,$36.00,Paid
+W10489,05/10/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10490,05/10/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10491,05/10/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10492,05/10/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10493,05/11/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10494,05/11/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10495,05/11/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10496,05/12/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10497,05/12/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10498,05/12/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10499,05/12/2026,Milk Frother,4,$42.00,$168.00,Paid
+W10500,05/12/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10501,05/12/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10502,05/13/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10503,05/13/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10504,05/13/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10505,05/14/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10506,05/14/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10507,05/14/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10508,05/15/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10509,05/15/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10510,05/15/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10511,05/15/2026,French Press,1,$36.00,$36.00,Paid
+W10512,05/15/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10513,05/16/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10514,05/16/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10515,05/16/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10516,05/16/2026,French Press,1,$36.00,$36.00,Paid
+W10517,05/16/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10518,05/16/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10519,05/16/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10520,05/17/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10521,05/17/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10522,05/17/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10523,05/17/2026,French Press,4,$36.00,$144.00,Paid
+W10524,05/17/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10525,05/17/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10526,05/18/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10527,05/18/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10528,05/18/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10529,05/18/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10530,05/18/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10531,05/19/2026,French Press,2,$36.00,$72.00,Paid
+W10493,05/19/2026,Burr Grinder,1,$129.00,$129.00,Refund
+W10533,05/19/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10534,05/19/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10535,05/19/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W19007,06/11/2026,House Blend 1 kg,1,$22.00,$22.00,On hold
+W10536,05/19/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10537,05/20/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10538,05/20/2026,French Press,1,$36.00,$36.00,Paid
+W10539,05/20/2026,French Press,2,$36.00,$72.00,Paid
+W10540,05/21/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10541,05/21/2026,Digital Scale,3,$24.90,$74.70,Paid
+W10542,05/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10543,05/21/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10544,05/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10545,05/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10546,05/21/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10547,05/21/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10548,05/21/2026,French Press,1,$36.00,$36.00,Paid
+W10549,05/21/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10550,05/22/2026,French Press,1,$36.00,$36.00,Paid
+W10551,05/22/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10552,05/22/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10553,05/22/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10554,05/23/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10555,05/23/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10556,05/23/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10557,05/23/2026,French Press,1,$36.00,$36.00,Paid
+W10558,05/23/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10559,05/23/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10560,05/23/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10561,05/24/2026,French Press,1,$36.00,$36.00,Paid
+W10562,05/24/2026,Digital Scale,3,$24.90,$74.70,Paid
+W10563,05/24/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10564,05/24/2026,French Press,1,$36.00,$36.00,Paid
+W10565,05/25/2026,French Press,1,$36.00,$36.00,Paid
+W10566,05/25/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10567,05/25/2026,Burr Grinder,2,$129.00,$258.00,Paid
+W10568,05/25/2026,French Press,1,$36.00,$36.00,Paid
+W10569,05/25/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10570,05/26/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10571,05/26/2026,"Espresso Cups, set of 4",3,$28.50,$85.50,Paid
+W10572,05/26/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10573,05/27/2026,French Press,1,$36.00,$36.00,Paid
+W10574,05/27/2026,French Press,2,$36.00,$72.00,Paid
+W10575,05/27/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10576,05/27/2026,French Press,1,$36.00,$36.00,Paid
+W10577,05/27/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10578,05/27/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10579,05/27/2026,French Press,10,$36.00,$360.00,Paid
+W10564,05/27/2026,French Press,1,$36.00,$36.00,Refund
+W10581,05/28/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10582,05/28/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10583,05/28/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10584,05/28/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10585,05/28/2026,"Espresso Cups, set of 4",3,$28.50,$85.50,Paid
+W10586,05/28/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10587,05/29/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10588,05/29/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10589,05/29/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10590,05/29/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10591,05/29/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10592,05/29/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10593,05/29/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10594,05/29/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10595,05/29/2026,French Press,1,$36.00,$36.00,Paid
+W10596,05/29/2026,Pour-over Kettle,3,$64.00,$192.00,Paid
+W10597,05/29/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10598,05/29/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10599,05/29/2026,French Press,1,$36.00,$36.00,Paid
+W10600,05/30/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10601,05/30/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10602,05/30/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10603,05/30/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10604,05/30/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10605,05/30/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10606,05/30/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10607,05/30/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10608,05/31/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10609,05/31/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10610,05/31/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10611,05/31/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10612,05/31/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10613,05/31/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10614,06/01/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10615,06/01/2026,"Filter Papers, 100 pack",3,$8.50,$25.50,Paid
+W10616,06/01/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10617,06/02/2026,French Press,2,$36.00,$72.00,Paid
+W10618,06/02/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10619,06/03/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10620,06/03/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10621,06/03/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10622,06/03/2026,Digital Scale,2,$24.90,$49.80,Paid
+W10623,06/04/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10624,06/04/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10625,06/04/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10626,06/04/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10627,06/04/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10628,06/04/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10629,06/04/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10630,06/04/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10631,06/05/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10632,06/05/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10633,06/05/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10634,06/05/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10635,06/05/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10636,06/05/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10637,06/05/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10638,06/05/2026,Digital Scale,3,$24.90,$74.70,Paid
+W10639,06/06/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10640,06/06/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10641,06/06/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10642,06/06/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10643,06/07/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10644,06/07/2026,Pour-over Kettle,16,$64.00,"$1,024.00",Paid
+W10645,06/07/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10646,06/08/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10609,06/08/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Refund
+W10648,06/08/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10649,06/08/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10650,06/08/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10651,06/08/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10652,06/08/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W19004,04/09/2026,,2,$8.50,$17.00,Paid
+W10653,06/08/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10654,06/09/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10655,06/09/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10656,06/09/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10657,06/09/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10658,06/09/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10659,06/09/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10660,06/09/2026,French Press,1,$36.00,$36.00,Paid
+W10661,06/09/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10662,06/09/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10663,06/09/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10664,06/10/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10665,06/10/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10666,06/10/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10667,06/11/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10668,06/11/2026,French Press,2,$36.00,$72.00,Paid
+W10669,06/11/2026,French Press,1,$36.00,$36.00,Paid
+W10670,06/12/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10671,06/12/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10672,06/12/2026,Pour-over Kettle,3,$64.00,$192.00,Paid
+W10673,06/12/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10665,06/12/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Refund
+W10675,06/13/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10676,06/13/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10677,06/13/2026,French Press,1,$36.00,$36.00,Paid
+W10678,06/13/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10679,06/14/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10680,06/14/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10681,06/14/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10682,06/14/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10683,06/14/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10684,06/15/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10685,06/15/2026,Burr Grinder,2,$129.00,$258.00,Paid
+W10686,06/15/2026,French Press,1,$36.00,$36.00,Paid
+W10687,06/15/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10688,06/15/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10689,06/15/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10690,06/15/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10691,06/16/2026,French Press,1,$36.00,$36.00,Paid
+W10692,06/16/2026,House Blend 1 kg,3,$22.00,$66.00,Paid
+W10693,06/16/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10694,06/16/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10695,06/16/2026,Milk Frother,3,$42.00,$126.00,Paid
+W10696,06/16/2026,French Press,1,$36.00,$36.00,Paid
+W10697,06/17/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10698,06/17/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10699,06/17/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10700,06/17/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10701,06/17/2026,"Espresso Cups, set of 4",2,$28.50,$57.00,Paid
+W10702,06/18/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10703,06/18/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10704,06/18/2026,Digital Scale,3,$24.90,$74.70,Paid
+W10705,06/18/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10706,06/19/2026,House Blend 1 kg,4,$22.00,$88.00,Paid
+W10707,06/19/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10708,06/19/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10709,06/19/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10710,06/19/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10711,06/19/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10712,06/19/2026,French Press,1,$36.00,$36.00,Paid
+W10713,06/19/2026,French Press,1,$36.00,$36.00,Paid
+W10714,06/20/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10715,06/20/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10716,06/20/2026,French Press,1,$36.00,$36.00,Paid
+W10717,06/20/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10686,06/20/2026,French Press,1,$36.00,$36.00,Refund
+W10719,06/20/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10720,06/20/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10716,06/20/2026,French Press,1,$36.00,$36.00,Refund
+W10722,06/21/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10723,06/21/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10724,06/21/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10697,06/21/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Refund
+W10726,06/21/2026,French Press,1,$36.00,$36.00,Paid
+W10727,06/22/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10728,06/22/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10729,06/22/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10730,06/22/2026,Burr Grinder,2,$129.00,$258.00,Paid
+W10731,06/22/2026,Milk Frother,2,$42.00,$84.00,Paid
+W19001,,French Press,1,$36.00,$36.00,Paid
+W10732,06/23/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10733,06/23/2026,"Espresso Cups, set of 4",4,$28.50,$114.00,Paid
+W10734,06/23/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10735,06/23/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10736,06/23/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10737,06/23/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10738,06/24/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10739,06/24/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10740,06/24/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10741,06/24/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10742,06/24/2026,French Press,1,$36.00,$36.00,Paid
+W10743,06/25/2026,Burr Grinder,4,$129.00,$516.00,Paid
+W10744,06/25/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10745,06/25/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10746,06/25/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10747,06/25/2026,Burr Grinder,30,$129.00,"$3,870.00",Paid
+W10748,06/26/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10749,06/26/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10750,06/26/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10751,06/26/2026,French Press,4,$36.00,$144.00,Paid
+W10752,06/26/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10753,06/27/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10754,06/27/2026,Burr Grinder,1,$129.00,$129.00,Paid
+W10755,06/27/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10756,06/27/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10757,06/27/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10758,06/27/2026,House Blend 1 kg,1,$22.00,$22.00,Paid
+W10759,06/28/2026,Milk Frother,2,$42.00,$84.00,Paid
+W10760,06/28/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10761,06/28/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10762,06/28/2026,French Press,1,$36.00,$36.00,Paid
+W10763,06/28/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10764,06/29/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
+W10765,06/29/2026,Milk Frother,1,$42.00,$42.00,Paid
+W10766,06/29/2026,Pour-over Kettle,1,$64.00,$64.00,Paid
+W10767,06/29/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10768,06/29/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10769,06/29/2026,"Espresso Cups, set of 4",1,$28.50,$28.50,Paid
+W10770,06/30/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10733,06/30/2026,"Espresso Cups, set of 4",4,$28.50,$114.00,Refund
+W10772,06/30/2026,Digital Scale,1,$24.90,$24.90,Paid
+W10773,06/30/2026,Burr Grinder,2,$129.00,$258.00,Paid
+W10753,06/27/2026,"Filter Papers, 100 pack",1,$8.50,$8.50,Paid
+W10534,05/19/2026,House Blend 1 kg,2,$22.00,$44.00,Paid
+W10527,05/18/2026,"Filter Papers, 100 pack",2,$8.50,$17.00,Paid
+W10495,05/11/2026,Pour-over Kettle,2,$64.00,$128.00,Paid
