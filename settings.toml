@@ -1,0 +1,71 @@
+# Settings for the monthly sales report.
+# Edit this file in any text editor. Lines that start with # are notes.
+
+[report]
+title = "Monthly sales report"
+
+# Used only when nothing in a file shows which way round its dates are.
+# "month-first" reads 03/04/2026 as 4 March, "day-first" reads it as 3 April,
+# "leave-out" lists such rows for you to check instead of guessing.
+date_order = "month-first"
+
+# Used only when nothing in a file shows its decimal mark: ".", "," or "leave-out".
+decimal_mark = "."
+
+# Sales outside these limits are treated as typing mistakes.
+earliest_date = 2015-01-01
+allow_future_dates = false
+
+
+[currency]
+# Everything is converted to this currency.
+report = "USD"
+
+# Used when a file doesn't say which currency it's in.
+default = "USD"
+
+# What the signs mean. Three-letter codes such as EUR always work.
+[currency.symbols]
+"$" = "USD"
+"€" = "EUR"
+"£" = "GBP"
+
+# How much one unit is worth in the report currency.
+# These are round example rates. Replace them with the rates you use.
+[currency.rates]
+EUR = 1.10
+GBP = 1.30
+
+
+# The names each column can have in your exports. Capitals, spaces and
+# punctuation don't matter. If a file has several of them, the first name wins.
+[columns]
+date = ["order date", "sale date", "transaction date", "date", "sold on", "datum", "bestelldatum"]
+product = ["product", "product name", "item", "item name", "description", "artikel", "produkt"]
+amount = ["line total", "total", "amount", "net amount", "total price", "betrag", "summe"]
+quantity = ["quantity", "qty", "units", "menge", "anzahl"]
+unit_price = ["unit price", "price", "price each", "einzelpreis"]
+order_id = ["order id", "order number", "order no", "order", "invoice", "receipt", "bestellnummer"]
+currency = ["currency", "currency code", "waehrung", "währung"]
+type = ["type", "transaction type", "status", "typ"]
+
+
+# How to treat the words in the type or status column.
+# Rows with any other word are left out and listed, so nothing is guessed.
+[types]
+sale = ["sale", "paid", "completed", "complete", "shipped", "fulfilled", "verkauf"]
+refund = ["refund", "return", "credit note", "erstattung"]
+leave_out = ["cancelled", "canceled", "void", "voided", "failed", "pending", "test"]
+
+
+# Different names for the same product: "name in the export" = "name in the report"
+[products]
+"Pour over kettle" = "Pour-over Kettle"
+"Wasserkessel" = "Pour-over Kettle"
+
+
+# Settings for single files. The name can contain * for any text.
+# You can set currency, date_order and decimal_mark.
+[[file]]
+name = "market_stall*"
+currency = "GBP"
