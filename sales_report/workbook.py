@@ -387,9 +387,15 @@ SALES_HEADINGS = ["Date", "Order", "Product", "Quantity", "Amount", "Currency", 
 
 def sales_cells(sale, names):
     """One sale as plain values, in the order of SALES_HEADINGS."""
-    return [sale.date.isoformat(), sale.order_id, names[sale.key], "" if sale.quantity is None else f"{sale.quantity:f}",
+    return [sale.date.isoformat(), _plain(sale.order_id), _plain(names[sale.key]), "" if sale.quantity is None else f"{sale.quantity:f}",
             f"{sale.amount:f}", sale.currency, f"{sale.converted:f}", "Refund" if sale.is_refund else "Sale",
-            sale.file, sale.row]
+            _plain(sale.file), sale.row]
+
+
+def _plain(text):
+    """Text for a CSV file. A leading apostrophe stops Excel from running a product name as a formula."""
+    text = str(text or "")
+    return "'" + text if text.lstrip().startswith(("=", "+", "-", "@")) or text.startswith(("\t", "\r")) else text
 
 
 def _parts(column):
