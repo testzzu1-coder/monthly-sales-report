@@ -135,3 +135,20 @@ class WholeRuns(FolderTest):
         with open(self.root / "report_rows.csv", encoding="utf-8-sig", newline="") as file:
             saved = [Decimal(row["Converted"]) for row in csv.DictReader(file)]
         self.assertEqual((len(saved), sum(saved)), (150_000, result.net))
+
+    def test_text_that_looks_like_a_formula_stays_text(self):
+        """An export can contain =HYPERLINK(...) as a product name. It must never run when the report is opened."""
+        (self.folder / "shop.csv").write_text('Order ID,Date,Product,Qty,Amount\n'
+                                              '=1+1,2026-02-13,"=HYPERLINK(""http://example.com"",""x"")",1,10.00\n'
+                                              '@A2,2026-02-14,+Tea,1,10.00\n', encoding="utf-8")
+        self.report()
+        sheet = load_workbook(self.output)["Sales"]
+        self.assertFalse([cell.value for row in sheet.iter_rows() for cell in row
+                          if cell.data_type == "f" and "HYPERLINK" in str(cell.value)])
+        self.assertIn("=HYPERLINK", " ".join(str(cell.value) for row in sheet.iter_rows() for cell in row))
+        self.output.unlink()
+        self.report(sheet_limit=1)
+        with open(self.root / "report_rows.csv", encoding="utf-8-sig", newline="") as file:
+            cells = [cell for row in csv.reader(file) for cell in row]
+        self.assertIn('\'=HYPERLINK("http://example.com","x")', cells)
+        self.assertFalse([cell for cell in cells if cell.startswith(("=", "+", "@"))])
