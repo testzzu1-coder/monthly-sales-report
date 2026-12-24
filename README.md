@@ -35,7 +35,7 @@ If nothing settles it, the default in the settings is used and the report says s
 Orders are matched by order number. Without one, identical rows are kept, because two customers can buy the same thing on the same day. If they come from different files, they're listed for you to check.
 
 ## Testing
-- 63 of 63 tests pass. They cover decimal commas, day and month order, refunds, duplicates across files, empty and damaged files, and a file with 150,000 rows
+- 64 of 64 tests pass. They cover decimal commas, day and month order, refunds, duplicates across files, empty and damaged files, and a file with 150,000 rows
 - The sample report matches totals that were added up before the messy files were made: 131,506.79 USD, for every month and product
 - A separate script adds up the finished report again in SQLite, without the cleaning code, and gets the same totals
 - Excel recalculated all 61 formulas in the summary sheets with no errors and the same net sales, refunds and units
